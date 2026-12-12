@@ -1,0 +1,44 @@
+{
+  "niche": "Tech, AI & Future Facts (Hindi)",
+  "target_duration_seconds": 35,
+  "language": "hi",
+  "research": {
+    "max_candidates": 8,
+    "use_hacker_news": true,
+    "use_wikipedia_on_this_day": true,
+    "rss_feeds": [
+      "https://feeds.arstechnica.com/arstechnica/technology-lab",
+      "https://www.technologyreview.com/feed/",
+      "https://www.nasa.gov/rss/dyn/breaking_news.rss"
+    ]
+  },
+  "llm": {
+    "models": [
+      "gemini-3.5-flash-lite",
+      "gemini-4-hydrogen",
+      "gemini-3.1-flash-lite"
+    ],
+    "temperature": 0.7
+  },
+  "tts": {
+    "voice": "hi-IN-SwaraNeural",
+    "rate": "+2%",
+    "pitch": "+0Hz"
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "prefer_pexels_broll": true,
+    "music_volume": 0.12,
+    "caption_words_per_chunk": 2,
+    "accent_color_hex": "#FFD400",
+    "brand_handle": "@iammera70"
+  },
+  "instagram": {
+    "graph_api_version": "v27.0",
+    "poll_interval_seconds": 5,
+    "poll_timeout_seconds": 240,
+    "share_to_feed": true
+  }
+}
